@@ -89,5 +89,5 @@
 
   // Apparition au défilement (le CSS la désactive si les animations sont réduites)
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
-  document.querySelectorAll('h2,.card,.rows li,.cols>div,.timeline li,.photo,.vid').forEach(el => { el.classList.add('rv'); io.observe(el); });
+  document.querySelectorAll('h2,.sk,.card,.rows li,.cols>div,.timeline li,.photo,.vid').forEach(el => { el.classList.add('rv'); io.observe(el); });
 })();
