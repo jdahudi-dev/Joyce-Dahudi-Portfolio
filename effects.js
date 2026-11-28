@@ -70,8 +70,8 @@
     const w = mk('div', 'hv ' + cls); media.replaceWith(w);
     w.append(media, mk('i', 'glare'), mk('div', 'ov', `<b>${title}</b>${desc ? `<small>${desc}</small>` : ''}${hint ? `<em>${hint}</em>` : ''}`)); return w;
   };
-  $$('#projets-list .card').forEach(c => { const m = c.firstElementChild, b = $('.badge', c); if (m) tilt(hv(m, $('h3', c).textContent, b ? b.textContent : '', m.tagName === 'IMG' ? 'Cliquer pour agrandir' : '', 'tilt'), 6); });
-  $$('#photos-list .photo').forEach(f => { const m = f.firstElementChild, [t, ...d] = $('figcaption', f).textContent.split(' : '); hv(m, t, d.join(' : '), m.tagName === 'IMG' ? 'Cliquer pour agrandir' : ''); });
+  $('#projets-list .card').forEach(c => { const m = c.firstElementChild; if (m && (m.tagName === 'IMG' || m.classList.contains('ph'))) tilt(hv(m, $('h3', c).textContent, '', 'Cliquer pour agrandir', 'tilt'), 6); });
+  // Les photos sont désormais consultées depuis les réseaux sociaux, pas dans une galerie intégrée.
   $$('.sk').forEach(c => tilt(c, 3));
 
   // E. Boutons magnétiques : ils suivent le curseur dès qu'il s'approche
@@ -113,7 +113,7 @@
 
   // G. Parallaxe, chronologies dynamiques et progression du défilement (une seule boucle légère)
   const TL = $$('#parcours,.timeline');
-  const PX = RM || innerWidth < 860 ? [] : [['.hero .aurora', .14], ['.hero-copy', .04], ['.vband .vid', -.05], ['.card .hv', -.06], ['.card>:not(.hv)', .04], ['#emitech .aurora', .12], ['#emitech .brand', -.04], ['#contact .aurora', .12]]
+  const PX = RM || innerWidth < 860 ? [] : [['.hero .aurora', .14], ['.hero-copy', .04], ['.card .hv', -.06], ['.card>:not(.hv)', .04], ['#emitech .aurora', .12], ['#emitech .brand', -.04], ['#contact .aurora', .12]]
     .flatMap(([s, k]) => $$(s).map(el => ({ el, k, c: el.closest('.card,section,.vband') })));
   const tick = () => {
     const vh = innerHeight;
