@@ -7,7 +7,7 @@
  const make = (tag, cls, html='') => { const n=document.createElement(tag); if(cls)n.className=cls; n.innerHTML=html; return n; };
 
  // Intro cinématique : durée maximale 2 secondes, cliquable pour passer.
- if(!reduce && !sessionStorage.getItem('jd-intro-seen')){
+ if(false && !reduce && !sessionStorage.getItem('jd-intro-seen')){
    const intro=make('div','cinema-intro','<div class="cinema-core"><i></i><b>JD</b><small>JOYCE DAHUDI</small></div><button type="button" aria-label="Passer l’introduction">PASSER ↗</button>');
    document.body.append(intro);
    const finish=()=>{if(!intro.isConnected)return; intro.classList.add('is-done'); sessionStorage.setItem('jd-intro-seen','1'); setTimeout(()=>intro.remove(),850);};
@@ -53,7 +53,7 @@
  });
 
  // Curseur lumineux avec libellé VOIR sur les projets.
- if(fine&&!reduce){
+ if(false && fine&&!reduce){
    const cursor=make('div','cinema-cursor','<span></span>');
    const dot=make('i','cursor-dot');
    document.body.append(cursor,dot);
