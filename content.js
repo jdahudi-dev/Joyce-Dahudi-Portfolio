@@ -19,14 +19,9 @@ window.CONTENT = {
   // RÉSEAUX SOCIAUX : collez l’URL complète dans url (https://…).
   // type : linkedin, facebook, instagram, tiktok, x, github
   social: [
-    { type: "linkedin",  nom: "LinkedIn personnel", url: "" },
-    { type: "linkedin",  nom: "LinkedIn EMITECH",   url: "" },
-    { type: "facebook",  nom: "Facebook personnel", url: "" },
-    { type: "facebook",  nom: "Facebook EMITECH",   url: "" },
-    { type: "instagram", nom: "Instagram",          url: "" },
-    { type: "tiktok",    nom: "TikTok",             url: "" },
-    { type: "x",         nom: "X / Twitter",        url: "" },
-    { type: "github",    nom: "GitHub",             url: "" }
+    { type: "linkedin",  nom: "LinkedIn personnel", url: "www.linkedin.com/in/joyce-d-644085275" },
+    { type: "facebook",  nom: "Facebook personnel", url: "www.facebook.com/joyce.dahudi" },
+    { type: "instagram", nom: "Instagram",          url: "www.instagram.com/joyce_dahudi" },
   ],
 
   // VIDÉOS. src : lien YouTube (conseillé) OU fichier MP4 local.
@@ -64,7 +59,7 @@ window.CONTENT = {
 
   // FORMATIONS et CERTIFICATIONS. fichier : PDF dans assets/documents/ (facultatif).
   formations: [
-    { lieu: "ISPT-Kin", titre: "BAC+4 en électrotechnique", date: "" }
+    { lieu: "ISPT-Kin", titre: "BAC+4 en électrotechnique", date: "2022 à Aout 2026 " }
   ],
   certifications: [
     // { titre: "Intitulé", organisme: "Organisme", date: "2026", fichier: "assets/documents/certificat.pdf" }
@@ -77,16 +72,16 @@ window.CONTENT = {
       badge: "Étude et simulation, sans installation industrielle", image: "",
       texte: [
         "<b>Cadre :</b> travail de fin de cycle, « Étude et mise en œuvre d’un système de gestion intelligente d’une sous-station électrique via la technologie IoT : cas de la sous-station Masina ».",
-        "<b>Problème étudié :</b> la surveillance et la supervision à distance d’une sous-station, avec détection des anomalies. <small class=\"todo\">À préciser</small>",
+        "<b>Problème étudié :</b> la surveillance et la supervision à distance d’une sous-station, avec détection des anomalies.,
         "<b>Approche et technologies envisagées :</b> ESP32 et Blynk ; surveillance des paramètres électriques, de la température et de certains paramètres du transformateur ; alertes en cas d’anomalie ; historique des mesures via Google Sheets.",
-        "<b>Objectifs :</b> suivre l’état de l’installation, alerter rapidement, conserver un historique exploitable."
+        "<b>Objectifs :</b> suivre l’état de l’installation, alerter rapidement, conserver un historique exploitable afin d’une bonne prise des décision."
       ] },
     { titre: "MAINT.AI, agent de maintenance prédictive",
       badge: "Prototype de hackathon, non commercialisé", image: "",
       texte: [
-        "Prototype développé lors d’un hackathon sur la maintenance prédictive. <small class=\"todo\">Nom et date de l’événement à compléter</small>",
+        "Prototype développé lors d’un hackathon sur la maintenance prédictive.,
         "<b>Technologies :</b> n8n, Claude (API Anthropic), Telegram, Google Sheets.",
-        "<b>Objectif :</b> exploiter des données de fonctionnement de moteurs pour produire un diagnostic et aider à anticiper les anomalies."
+        "<b>Objectif :</b> exploiter des données de fonctionnement de moteurs pour produire un diagnostic et aider à anticiper les anomalies et les pannes."
       ] },
     { titre: "EMITECH",
       badge: "Initiative en développement", image: "",
@@ -96,12 +91,12 @@ window.CONTENT = {
 
   // ENGAGEMENT (chronologie). date : "" = « Date à compléter ». photo : facultative.
   engagement: [
-    { date: "", photo: "", titre: "Bénévolat et engagement citoyen avec U-Report / UNICEF" },
-    { date: "", photo: "", titre: "Participation aux initiatives de jeunesse" },
-    { date: "", photo: "", titre: "Transmission des connaissances" },
-    { date: "", photo: "", titre: "Développement personnel et leadership" },
-    { date: "", photo: "", titre: "Promotion des compétences féminines dans les domaines techniques" }
+    { date: "2022 à ce jour", photo: "", titre: "Bénévolat et engagement citoyen avec U-Report / UNICEF" },
+    { date: "2023 à ce jour", photo: "", titre: "Participation aux initiatives de jeunesse" },
+    { date: "2026 à ce jour", photo: "", titre: "Transmission des connaissances" },
+    { date: "2025 à ce jour", photo: "", titre: "Développement personnel et leadership" },
+    { date: "2022 à ce jour", photo: "", titre: "Promotion des compétences féminines dans les domaines techniques" }
   ],
 
-  distinctions: ["1re place en littérature", "3e place au pitch de projet", "Concours Minzoto Star 2025"]
+  distinctions: ["1re place en littérature", "3e place au pitch de projet", " Au Concours Minzoto Star 2025"]
 };
