@@ -117,3 +117,8 @@ section.is-entering .wrap{animation:sectionReveal .8s var(--ease) both}
  .rows li{gap:8px}
 }
 @media(prefers-reduced-motion:reduce){section.is-entering .wrap{animation:none!important}}
+
+/* Scroll reveal choreography */
+.reveal-item{opacity:0;transform:translateY(34px);filter:blur(3px);transition:opacity .85s var(--ease) var(--reveal-delay,0ms),transform .85s var(--ease) var(--reveal-delay,0ms),filter .85s var(--ease) var(--reveal-delay,0ms)}
+.reveal-item.reveal-visible{opacity:1;transform:none;filter:blur(0)}
+@media(prefers-reduced-motion:reduce){.reveal-item{opacity:1;transform:none;filter:none;transition:none}}
