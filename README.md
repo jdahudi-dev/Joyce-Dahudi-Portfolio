@@ -13,11 +13,11 @@ assets/logos, assets/images, assets/videos, assets/documents
 ```
 
 ## Remplacer ou ajouter un média
-**Logo, portrait** : copiez le fichier dans `assets/logos/` ou `assets/images/`, puis dans `content.js` écrivez son chemin, par exemple `portrait: "assets/images/joyce.jpg"`. Tant que le champ est vide, une image de remplacement s’affiche.
+**Logo, portrait** : sur GitHub, ouvrez le dossier `assets/images/` (ou créez-le avec **Add file → Create new file** et un nom comme `assets/images/.gitkeep`). Cliquez sur **Add file → Upload files**, déposez votre photo, puis **Commit changes**. Ensuite, dans `content.js`, renseignez `portrait: "assets/images/nom-de-la-photo.jpg"`. Pour le logo EMITECH, renseignez `logoEmitech: "assets/images/logo-emitech.png"`. Tant que le champ est vide, un emplacement de remplacement s’affiche.
 
-**Nouvelle photo** : dans `photos`, copiez une ligne `{ categorie: "…", src: "", legende: "" }` et renseignez `src: "assets/images/ma-photo.jpg"`. Un clic sur la photo l’agrandit.
+**Nouvelle photo** : téléversez d’abord le fichier dans `assets/images/` via **Add file → Upload files**. Puis dans `content.js`, ajoutez une entrée dans `photos`, par exemple `{ categorie: "Stage SNEL", src: "assets/images/stage-snel.jpg", legende: "Activité de terrain" }`. Un clic sur la photo l’agrandit. Utilisez des noms simples sans espaces ni accents.
 
-**Nouvelle vidéo** : dans `videos`, copiez une ligne et renseignez `src`.
+**Nouvelle vidéo** : pour un MP4, téléversez le fichier dans `assets/videos/` via **Add file → Upload files**, puis ajoutez une ligne dans `videos` et renseignez `src: "assets/videos/ma-video.mp4"`. Pour une vidéo lourde, privilégiez YouTube en mode « non répertoriée » et collez le lien dans `src`.
 - Lien YouTube (recommandé pour les vidéos lourdes) : mettez la vidéo en « non répertoriée » sur YouTube et collez son lien. La miniature est automatique.
 - Fichier MP4 : placez-le dans `assets/videos/` (idéalement moins de 25 Mo) et écrivez `src: "assets/videos/demo.mp4"`. Ajoutez `poster: "assets/images/miniature.jpg"` pour choisir la miniature.
 - La vidéo ne se charge qu’au clic, et le bouton « Agrandir » l’ouvre en grand.
@@ -27,7 +27,7 @@ assets/logos, assets/images, assets/videos, assets/documents
 
 **Réseaux sociaux, e-mail, WhatsApp** : renseignez `social` et `contact` (WhatsApp : chiffres seulement, indicatif pays inclus, sans « + »).
 
-**Formulaire** : créez un formulaire sur formspree.io (gratuit), puis mettez son identifiant dans `contact.formspree`.
+**Formulaire** : le formulaire d’envoi n’est pas activé pour le moment, afin d’éviter un bouton qui ne transmettrait aucun message. Le portfolio affiche déjà l’adresse e-mail et le lien WhatsApp. Pour activer le formulaire plus tard, créez un formulaire sur formspree.io puis renseignez son identifiant dans `contact.formspree`.
 
 ## Optimiser les images
 Format JPG ou WebP, largeur maximale 1600 px, moins de 300 Ko par image (squoosh.app, gratuit). Évitez les espaces et accents dans les noms de fichiers.
