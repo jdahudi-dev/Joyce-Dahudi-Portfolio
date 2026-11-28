@@ -4,7 +4,7 @@
    puis renseigner leur chemin dans les champs src correspondants.
    ============================================================ */
 window.CONTENT = {
-  images: { logo: "", logoEmitech: "", portrait: "assets/images/WhatsApp Image 2026-11-28 at 15.31.23.jpeg" },
+  images: { logo: "", logoEmitech: "assets/logos/Dark Modern Bold Gym and Fitness Logo_20261030_114858_0000.png", portrait: "assets/images/WhatsApp Image 2026-11-28 at 15.31.23.jpeg" },
 
   // Coordonnées publiques
   contact: { email: "jdahudi@gmail.com", whatsapp: "243974273202", formspree: "" },
