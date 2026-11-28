@@ -36,7 +36,7 @@ section.dark{overflow:hidden}
 .idle .aurora i,.idle .circuit path,.idle .rings *,.idle .tag,.idle .hero-photo>*{animation-play-state:paused}
 
 /* D. Portrait flottant */
-.hero{padding-bottom:210px}
+.hero{padding-bottom:105px}
 .hero-photo>.ph,.hero-photo>img{animation:floaty 7s ease-in-out infinite}
 @keyframes floaty{50%{transform:translateY(-12px)}}
 .rings{position:absolute;inset:-12%;pointer-events:none}
@@ -53,7 +53,7 @@ section.dark{overflow:hidden}
 .tag i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 1.6s ease-in-out infinite}
 .t1{right:-4%;top:6%}.t2{left:-6%;top:46%;animation-delay:-1.5s}.t3{right:-8%;top:34%;animation-delay:-3s}
 @keyframes pulse{50%{transform:scale(1.6);opacity:.5}}
-.cue{position:absolute;left:50%;bottom:130px;translate:-50% 0;z-index:2;display:grid;justify-items:center;gap:8px;color:#cfdcf5;text-decoration:none;font-size:.8rem}
+.cue{position:absolute;left:50%;bottom:28px;translate:-50% 0;z-index:2;display:grid;justify-items:center;gap:8px;color:#cfdcf5;text-decoration:none;font-size:.8rem}
 .cue i{width:22px;height:36px;border:2px solid rgba(255,255,255,.45);border-radius:14px;position:relative}
 .cue i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:wheel 1.8s infinite}
 @keyframes wheel{from{opacity:1}to{opacity:0;transform:translateY(14px)}}
@@ -132,7 +132,7 @@ section.dark{overflow:hidden}
 .ico{transition:background .3s,color .3s,box-shadow .3s}
 
 @media(max-width:860px){
- .hero{padding-bottom:220px}.cue{bottom:140px}
+ .hero{padding-bottom:105px}.cue{bottom:24px}
  .t1,.t3{right:0}.t2{left:-2%}
  .aurora i{filter:blur(50px)}.aurora i:nth-child(3){display:none}
 }
