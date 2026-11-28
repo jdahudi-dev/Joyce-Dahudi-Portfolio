@@ -57,12 +57,7 @@
   const idle = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('idle', !e.isIntersecting)));
   $$('.hero,#emitech,#contact').forEach(s => idle.observe(s));
 
-  // D. Portrait flottant : anneaux, particules en orbite, indicateurs
-  const hp = $('.hero-photo');
-  if (hp) {
-    hp.prepend(mk('div', 'rings', '<svg viewBox="0 0 100 100" aria-hidden="true"><circle class="r1" cx="50" cy="50" r="49"/><circle class="r2" cx="50" cy="50" r="43"/></svg><span class="orb o1"><i></i></span><span class="orb o2"><i></i></span>'));
-    ['IoT', 'Data', 'Énergie'].forEach((t, i) => hp.append(mk('span', 'tag t' + (i + 1), '<i></i>' + t)));
-  }
+  // Portrait volontairement sobre : un cadre rectangulaire, sans anneaux ni étiquettes flottantes.
 
   // H + I. Inclinaison 3D, reflet, zoom, titre et description au survol
   const tilt = (el, max) => {
@@ -118,7 +113,7 @@
 
   // G. Parallaxe, chronologies dynamiques et progression du défilement (une seule boucle légère)
   const TL = $$('#parcours,.timeline');
-  const PX = RM || innerWidth < 860 ? [] : [['.hero .aurora', .14], ['.hero .rings', -.05], ['.hero-copy', .04], ['.vband .vid', -.05], ['.card .hv', -.06], ['.card>:not(.hv)', .04], ['#emitech .aurora', .12], ['#emitech .brand', -.04], ['#contact .aurora', .12]]
+  const PX = RM || innerWidth < 860 ? [] : [['.hero .aurora', .14], ['.hero-copy', .04], ['.vband .vid', -.05], ['.card .hv', -.06], ['.card>:not(.hv)', .04], ['#emitech .aurora', .12], ['#emitech .brand', -.04], ['#contact .aurora', .12]]
     .flatMap(([s, k]) => $$(s).map(el => ({ el, k, c: el.closest('.card,section,.vband') })));
   const tick = () => {
     const vh = innerHeight;
