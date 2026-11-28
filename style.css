@@ -215,3 +215,26 @@ dialog img{max-height:80vh;display:block;margin:auto;border-radius:14px}
  #apropos .split>div:first-child{max-width:320px}
 }
 @media(max-width:480px){#photos-list{column-count:1}.fc{font-size:.72rem}}
+
+
+/* Ajustements de mise en page : portrait plus discret, sections épurées */
+.hero-grid{grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr);gap:clamp(24px,4vw,56px)}
+.hero-photo{max-width:270px;width:100%;margin:0 auto}
+.hero-photo>.ph,.hero-photo>img{aspect-ratio:4/5;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.22)}
+#apropos .split{display:block;max-width:900px;margin-inline:auto}
+#apropos .split>div:first-child{max-width:none;padding:clamp(22px,3vw,34px);background:rgba(255,255,255,.72);border:1px solid rgba(10,31,68,.09);border-radius:20px;box-shadow:0 12px 34px rgba(10,31,68,.07)}
+#apropos .split>div:first-child::after{content:none!important}
+#apropos .split p{max-width:76ch;line-height:1.85}
+#formations,#certifs{margin-bottom:28px}
+#formations li,#certifs li{align-items:start}
+#projets-list .card{display:block;padding:clamp(22px,3vw,32px)}
+#projets-list .card>.badge{display:inline-flex;margin-bottom:12px}
+#projets-list .card h3{margin-top:4px}
+#emitech .brand{grid-template-columns:minmax(130px,220px) 1fr;align-items:center;gap:clamp(24px,4vw,48px)}
+#emitech .brand [data-img],#emitech .brand .ph,#emitech .brand img{width:100%;max-width:210px;aspect-ratio:1;object-fit:contain;border-radius:18px;padding:10px;background:rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.2)}
+@media(max-width:860px){
+ .hero-grid{grid-template-columns:1fr}
+ .hero-photo{max-width:230px;margin:8px auto 0}
+ #emitech .brand{grid-template-columns:1fr;text-align:center}
+ #emitech .brand [data-img],#emitech .brand .ph,#emitech .brand img{margin-inline:auto}
+}
