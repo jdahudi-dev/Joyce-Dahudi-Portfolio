@@ -75,12 +75,24 @@
   $('#distinctions').append(...C.distinctions.map(d => H('li', '', d)));
 
   // Coordonnées et réseaux
-  const k = C.contact, ICO = { linkedin: 'in', facebook: 'f', instagram: 'ig', tiktok: 'tt', x: 'X', github: 'gh' };
+  const k = C.contact;
+  const ICO = {
+    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5H2V22h3V8.5ZM3.5 2A1.75 1.75 0 1 0 3.5 5.5 1.75 1.75 0 0 0 3.5 2ZM22 13.7c0-4.1-2.2-6-5.1-6a4.4 4.4 0 0 0-3.9 2.1V8.5h-3V22h3v-7.1c0-1.9.4-3.8 2.8-3.8s2.4 2.2 2.4 3.9V22h3.1l.7-8.3Z"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5c-.9-.1-1.8-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.9v2.3H7V13h3.2v9H14Z"/></svg>',
+    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg>',
+    tiktok: '♪', x: '𝕏', github: '⌘'
+  };
   const item = (ic, nom, url) => H('li', '', '<span class="ico" aria-hidden="true">' + ic + '</span>' + (url ? '<a href="' + url + '" target="_blank" rel="noopener">' + nom + '</a>' : nom + ' : ' + TODO));
   $('#socials').append(item('@', 'E-mail professionnel', k.email && 'mailto:' + k.email), item('wa', 'WhatsApp', k.whatsapp && 'https://wa.me/' + k.whatsapp),
-    ...C.social.map(s => item(ICO[s.type] || '#', s.nom, s.url)));
+    ...C.social.map(s => item(ICO[s.type] || '•', 'Joyce Dahudi', s.url)));
   $('#wa').href = k.whatsapp ? 'https://wa.me/' + k.whatsapp : '#contact';
-  $('#cform').action = 'https://formspree.io/f/' + k.formspree;
+
+  // Sans identifiant Formspree, ne pas afficher un formulaire qui échouerait à l’envoi.
+  if (k.formspree) {
+    $('#cform').action = 'https://formspree.io/f/' + k.formspree;
+  } else {
+    $('#cform').replaceWith(H('div', 'form-note', '<p>Pour me contacter, écrivez directement à <a href="mailto:' + k.email + '">' + k.email + '</a> ou utilisez WhatsApp.</p><small>Le formulaire de message sera activé lors de la configuration de son service d’envoi.</small>'));
+  }
 
   // Retour en haut
   const top = $('#top');
