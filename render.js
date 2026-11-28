@@ -50,19 +50,22 @@
     if (x.photo) li.lastChild.append(zoomable(img(x.photo, x.lieu, '', 'thumb'), x.photo, x.lieu));
     return li;
   }));
-  $('#certifs').append(...C.formations.map(f => row(f.lieu, f.date, 'Formation : ' + f.titre + '.')),
-    ...C.certifications.map(c => row(c.titre, c.date, (c.organisme || '') + (c.fichier ? ' <a href="' + c.fichier + '" target="_blank" rel="noopener">Voir le document</a>' : ''))));
+  $('#formations').append(...C.formations.map(f => row(f.lieu, f.date, f.titre + '.')));
+  $('#certifs').append(...C.certifications.map(c => row(c.titre, c.date, (c.organisme || '') + (c.fichier ? ' <a href="' + c.fichier + '" target="_blank" rel="noopener">Voir le document</a>' : ''))));
   if (!C.certifications.length) $('#certifs').append(row('Certifications', '', TODO));
 
   $('#projets-list').append(...C.projets.map(p => {
     const a = H('article', 'card');
-    a.append(zoomable(img(p.image, 'Capture : ' + p.titre, 'Capture d’écran', 'shot sm'), p.image, p.titre), H('span', 'badge', p.badge), H('h3', '', p.titre));
+    if (p.image) a.append(zoomable(img(p.image, 'Capture : ' + p.titre, 'Capture d’écran', 'shot sm'), p.image, p.titre));
+    a.append(H('span', 'badge', p.badge), H('h3', '', p.titre));
     p.texte.forEach(t => a.append(H('p', '', t)));
     if (p.lien) a.append(H('p', '', '<a class="link" href="' + p.lien + '">' + p.lienTexte + '</a>'));
     return a;
   }));
-  $('#videos-list').append(...C.videos.filter(v => v.zone === 'galerie').map(video));
-  $('#photos-list').append(...C.photos.map(p => {
+  const videoList = $('#videos-list');
+  if (videoList) videoList.append(...C.videos.filter(v => v.zone === 'galerie').map(video));
+  const photoList = $('#photos-list');
+  if (photoList) photoList.append(...C.photos.map(p => {
     const f = H('figure', 'photo');
     f.append(zoomable(img(p.src, p.legende || p.categorie, p.categorie, 'shot'), p.src, p.legende || p.categorie), H('figcaption', '', p.categorie + (p.legende ? ' : ' + p.legende : '')));
     return f;
