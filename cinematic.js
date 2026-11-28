@@ -19,7 +19,7 @@
  // Lenis : chargement différé, repli sur le scroll natif si le CDN est indisponible.
  if(!reduce && !matchMedia('(max-width:700px)').matches){
    const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js'; s.defer=true;
-   s.onload=()=>{ if(!window.Lenis)return; const lenis=new Lenis({duration:1.15,easing:t=>1-Math.pow(1-t,4),smoothWheel:true, smoothTouch:false}); const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)}; requestAnimationFrame(raf); };
+   s.onload=()=>{ if(!window.Lenis)return; const lenis=new Lenis({duration:1.15,easing:t=>1-Math.pow(1-t,4),smoothWheel:true, smoothTouch:false}); window.lenis=lenis; const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)}; requestAnimationFrame(raf); };
    document.head.append(s);
  }
 
