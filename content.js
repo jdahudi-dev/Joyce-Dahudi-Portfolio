@@ -1,102 +1,139 @@
 /* ============================================================
-   content.js : TOUT LE CONTENU MODIFIABLE DU SITE
-   Vous modifiez uniquement ce fichier, jamais index.html.
-   - "" (vide) = information pas encore disponible : le site affiche
-     « À compléter » ou une image de remplacement élégante.
-   - Rangez vos fichiers dans : assets/logos/, assets/images/,
-     assets/videos/ (petits MP4) et assets/documents/ (PDF).
-   - Ajouter un élément = copier une ligne { … } puis la modifier.
+   content.js : contenu modifiable du portfolio de Joyce Dahudi.
+   Médias : déposer les fichiers dans assets/images/ ou assets/videos/
+   puis renseigner leur chemin dans les champs src correspondants.
    ============================================================ */
 window.CONTENT = {
-
-  // LOGOS ET PORTRAIT. Exemple : portrait: "assets/images/joyce.jpg"
   images: { logo: "", logoEmitech: "", portrait: "" },
 
-  // CONTACT. whatsapp : chiffres seulement, avec indicatif pays, sans + ni espaces.
-  // formspree : identifiant du formulaire (voir README).
-  contact: { email: "", whatsapp: "", formspree: "VOTRE_ID" },
+  // Coordonnées publiques
+  contact: { email: "jdahudi@gmail.com", whatsapp: "243974273202", formspree: "" },
 
-  // RÉSEAUX SOCIAUX : collez l’URL complète dans url (https://…).
-  // type : linkedin, facebook, instagram, tiktok, x, github
+  // Profils sociaux : liens complets, icônes affichées par le site.
   social: [
-    { type: "linkedin",  nom: "LinkedIn personnel", url: "www.linkedin.com/in/joyce-d-644085275" },
-    { type: "facebook",  nom: "Facebook personnel", url: "www.facebook.com/joyce.dahudi" },
-    { type: "instagram", nom: "Instagram",          url: "www.instagram.com/joyce_dahudi" },
+    { type: "linkedin", nom: "Joyce Dahudi", url: "https://www.linkedin.com/in/joyce-d-644085275" },
+    { type: "facebook", nom: "Joyce Dahudi", url: "https://www.facebook.com/joyce.dahudi" },
+    { type: "instagram", nom: "Joyce Dahudi", url: "https://www.instagram.com/joyce_dahudi" }
   ],
 
-  // VIDÉOS. src : lien YouTube (conseillé) OU fichier MP4 local.
-  // poster : miniature (facultative pour YouTube). zone : "accueil", "emitech" ou "galerie".
+  // Ajouter le lien YouTube ou le chemin MP4 dans src.
   videos: [
-    { id: "presentation", zone: "accueil", titre: "Vidéo de présentation",          src: "", poster: "" },
-    { id: "emitech",      zone: "emitech", titre: "Présentation vidéo d’EMITECH",   src: "", poster: "" },
-    { zone: "galerie", titre: "Démonstration de MAINT.AI",        src: "", poster: "" },
-    { zone: "galerie", titre: "Simulation IoT de la sous-station", src: "", poster: "" },
-    { zone: "galerie", titre: "Démonstration technique",           src: "", poster: "" },
-    { zone: "galerie", titre: "Extrait de formation",              src: "", poster: "" }
+    { id: "presentation", zone: "accueil", titre: "Vidéo de présentation", src: "", poster: "" },
+    { id: "emitech", zone: "emitech", titre: "Présentation vidéo d’EMITECH", src: "", poster: "" },
+    { zone: "galerie", titre: "Démonstration de MAINT.AI", src: "", poster: "" },
+    { zone: "galerie", titre: "Simulation IoT de la sous-station Masina", src: "", poster: "" },
+    { zone: "galerie", titre: "Démonstration technique", src: "", poster: "" },
+    { zone: "galerie", titre: "Extrait de formation", src: "", poster: "" }
   ],
 
-  // PHOTOS (galerie). categorie : texte libre (Terrain, Stages, Formation…).
   photos: [
-    { categorie: "Terrain",              src: "", legende: "" },
-    { categorie: "Stages",               src: "", legende: "" },
-    { categorie: "Formation",            src: "", legende: "" },
-    { categorie: "Activités techniques", src: "", legende: "" },
-    { categorie: "Événements",           src: "", legende: "" },
-    { categorie: "Travaux graphiques",   src: "", legende: "" }
+    { categorie: "Terrain et interventions", src: "", legende: "" },
+    { categorie: "Stages professionnels", src: "", legende: "" },
+    { categorie: "Formation et transmission", src: "", legende: "" },
+    { categorie: "Projets techniques", src: "", legende: "" },
+    { categorie: "Événements et engagements", src: "", legende: "" },
+    { categorie: "Création digitale", src: "", legende: "" }
   ],
 
-  // EXPÉRIENCES (de la plus récente à la plus ancienne). photo : facultative.
   experiences: [
-    { lieu: "Collège Yves Marcel", date: "Février à avril 2026", photo: "",
-      texte: "Stage pédagogique : expérience dans l’environnement éducatif, activités d’enseignement et de transmission des connaissances." },
-    { lieu: "SNEL", date: "Avril à juin 2025", photo: "",
-      texte: "Stage en environnement électrique : observation et participation aux activités liées aux pannes, découverte des cabines, postes et sous-stations, familiarisation avec la maintenance et l’exploitation des installations." },
-    { lieu: "INPP", date: "Février à mars 2024", photo: "",
-      texte: "Stage technique : dépannage dans les salles et installations, alimentation de moteurs asynchrones triphasés, étude et pratique du démarrage étoile-triangle." },
-    { lieu: "Autres expériences", date: "", photo: "",
-      texte: "Assistante technique (appui administratif, préparation de propositions, suivi d’activités) ; bénévolat U-Report / UNICEF ; communication et promotion événementielle." }
+    {
+      lieu: "Collège Yves Marcel",
+      date: "Février à avril 2026",
+      photo: "",
+      texte: "Stage pédagogique : mise en pratique des connaissances pédagogiques ; préparation et animation de séances d’enseignement ; gestion de classe et évaluation des apprenants."
+    },
+    {
+      lieu: "SNEL",
+      date: "Avril à juin 2025",
+      photo: "",
+      texte: "Stage en environnement électrique : découverte des installations et équipements du réseau ; participation aux activités de localisation des défauts électriques souterrains afin de contribuer à la prévention des risques ; observation des opérations de dépannage et de maintenance."
+    },
+    {
+      lieu: "INPP",
+      date: "Février à mars 2024",
+      photo: "",
+      texte: "Stage technique : dépannage et maintenance des installations de l’institut ; travaux sur les moteurs asynchrones triphasés, notamment leur démarrage et leur maintien en fonctionnement ; installation et maintenance des locaux."
+    },
+    {
+      lieu: "SDA Consulting",
+      date: "",
+      photo: "",
+      texte: "Assistante technique : appui aux activités techniques et administratives, préparation de documents et accompagnement du suivi des activités."
+    },
+    {
+      lieu: "Femme Ambitieuse",
+      date: "",
+      photo: "",
+      texte: "Responsable marketing : participation à la communication digitale, à la gestion des pages et publications et au développement de la visibilité sur les réseaux sociaux."
+    },
+    {
+      lieu: "U-Report / UNICEF",
+      date: "Engagement bénévole",
+      photo: "",
+      texte: "Bénévole et secrétaire adjointe : participation aux initiatives citoyennes et aux activités d’engagement des jeunes."
+    }
   ],
 
-  // FORMATIONS et CERTIFICATIONS. fichier : PDF dans assets/documents/ (facultatif).
   formations: [
-    { lieu: "ISPT-Kin", titre: "BAC+4 en électrotechnique", date: "2022 à Aout 2026 " }
+    { lieu: "ISPT-Kin", titre: "Diplôme en électrotechnique A0", date: "Août 2026" }
   ],
+
   certifications: [
-    // { titre: "Intitulé", organisme: "Organisme", date: "2026", fichier: "assets/documents/certificat.pdf" }
+    { titre: "Leadership", organisme: "", date: "", fichier: "" },
+    { titre: "Employabilité", organisme: "", date: "", fichier: "" },
+    { titre: "Installation photovoltaïque", organisme: "", date: "", fichier: "" },
+    { titre: "Marketing digital", organisme: "", date: "", fichier: "" }
   ],
 
-  // PROJETS. texte : une ligne par paragraphe (le HTML <b></b> est accepté).
-  // image : capture d’écran (facultative).
   projets: [
-    { titre: "Gestion intelligente d’une sous-station électrique via l’IoT",
-      badge: "Étude et simulation, sans installation industrielle", image: "",
+    {
+      titre: "Gestion intelligente d’une sous-station électrique via l’IoT",
+      badge: "Travail de fin de cycle — étude et simulation",
+      image: "",
       texte: [
-        "<b>Cadre :</b> travail de fin de cycle, « Étude et mise en œuvre d’un système de gestion intelligente d’une sous-station électrique via la technologie IoT : cas de la sous-station Masina ».",
-        "<b>Problème étudié :</b> la surveillance et la supervision à distance d’une sous-station, avec détection des anomalies.,
-        "<b>Approche et technologies envisagées :</b> ESP32 et Blynk ; surveillance des paramètres électriques, de la température et de certains paramètres du transformateur ; alertes en cas d’anomalie ; historique des mesures via Google Sheets.",
-        "<b>Objectifs :</b> suivre l’état de l’installation, alerter rapidement, conserver un historique exploitable afin d’une bonne prise des décision."
-      ] },
-    { titre: "MAINT.AI, agent de maintenance prédictive",
-      badge: "Prototype de hackathon, non commercialisé", image: "",
+        "<b>Contexte :</b> étude appliquée à la sous-station Masina, portant sur la supervision et la gestion intelligente d’une installation électrique.",
+        "<b>Problématique :</b> les relevés manuels et les déplacements fréquents rendent la surveillance des paramètres de la sous-station moins réactive.",
+        "<b>Solution étudiée :</b> architecture IoT autour d’un ESP32, avec visualisation via Blynk, historique des mesures dans Google Sheets et alertes en cas de dépassement des seuils.",
+        "<b>Fonctions envisagées :</b> suivi de paramètres électriques et thermiques, alertes Wi-Fi/SMS, signalisation par LED et buzzer et commande d’un ventilateur selon la température.",
+        "<b>État du projet :</b> étude et simulation ; aucune installation industrielle réelle n’a été réalisée."
+      ]
+    },
+    {
+      titre: "MAINT.AI — agent de maintenance prédictive",
+      badge: "Prototype développé dans un contexte de hackathon",
+      image: "",
       texte: [
-        "Prototype développé lors d’un hackathon sur la maintenance prédictive.,
-        "<b>Technologies :</b> n8n, Claude (API Anthropic), Telegram, Google Sheets.",
-        "<b>Objectif :</b> exploiter des données de fonctionnement de moteurs pour produire un diagnostic et aider à anticiper les anomalies et les pannes."
-      ] },
-    { titre: "EMITECH",
-      badge: "Initiative en développement", image: "",
-      texte: ["Création et développement d’une initiative entrepreneuriale axée sur les services techniques, numériques et la formation."],
-      lien: "#emitech", lienTexte: "Voir la présentation d’EMITECH" }
+        "<b>Objectif :</b> exploiter les données de fonctionnement de moteurs électriques triphasés afin d’identifier les anomalies et d’aider à anticiper les pannes.",
+        "<b>Technologies :</b> n8n, Claude via API Anthropic et Google Sheets ; canaux de restitution envisagés via une interface web et Telegram.",
+        "<b>Fonctionnement :</b> collecte des paramètres du moteur, analyse selon des règles et génération d’un diagnostic avec niveau de risque et recommandations.",
+        "<b>État :</b> prototype en développement, non commercialisé."
+      ]
+    },
+    {
+      titre: "EMITECH — Engineers Mindset Technology",
+      badge: "Initiative entrepreneuriale en développement",
+      image: "",
+      texte: [
+        "<b>Vision :</b> mettre le développement au service de la jeunesse à travers des services techniques, numériques et des initiatives de développement des compétences.",
+        "<b>Domaines :</b> installations et maintenance électriques, solutions photovoltaïques, réfrigération et climatisation, vidéosurveillance, outils bureautiques, création digitale et accompagnement numérique.",
+        "<b>Valeurs :</b> savoir-faire, savoir-être, savoir-vivre, discipline, responsabilité, constance, leadership et épanouissement humain.",
+        "<b>Signature :</b> « Toute transformation commence par l’esprit » — Think. Build. Lead."
+      ],
+      lien: "#emitech",
+      lienTexte: "Découvrir EMITECH"
+    }
   ],
 
-  // ENGAGEMENT (chronologie). date : "" = « Date à compléter ». photo : facultative.
   engagement: [
     { date: "2022 à ce jour", photo: "", titre: "Bénévolat et engagement citoyen avec U-Report / UNICEF" },
-    { date: "2023 à ce jour", photo: "", titre: "Participation aux initiatives de jeunesse" },
-    { date: "2026 à ce jour", photo: "", titre: "Transmission des connaissances" },
-    { date: "2025 à ce jour", photo: "", titre: "Développement personnel et leadership" },
-    { date: "2022 à ce jour", photo: "", titre: "Promotion des compétences féminines dans les domaines techniques" }
+    { date: "2025", photo: "", titre: "Participation au concours Minzoto Star" },
+    { date: "2025 à ce jour", photo: "", titre: "Engagement dans le développement des compétences et le leadership" },
+    { date: "2026 à ce jour", photo: "", titre: "Transmission des connaissances et activités de formation" },
+    { date: "", photo: "", titre: "Promotion des compétences et de la visibilité des femmes dans les domaines techniques" }
   ],
 
-  distinctions: ["1re place en littérature", "3e place au pitch de projet", " Au Concours Minzoto Star 2025"]
+  distinctions: [
+    "1re place en littérature — Concours Minzoto Star 2025",
+    "3e place au pitch de projet — Concours Minzoto Star 2025"
+  ]
 };
